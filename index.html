@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="portfolio-icon.png" type="image/x-icon" />
+    <title>Benziane Younes — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Benziane Younes — Frontend Developer (HTML, CSS, Tailwind, JS, React)"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" id="app">
+      <header>
+        <div class="brand">
+          <div class="logo">BY</div>
+          <div>
+            <h1>Benziane Younes</h1>
+            <p class="muted">Frontend Developer — Algeria</p>
+          </div>
+        </div>
+
+        <nav>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <div class="theme-toggle" id="themeToggle" title="Toggle theme">
+            🌙
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-card reveal" id="introCard">
+            <div class="intro">
+              <h2 id="hdd">Hello — I'm <strong>Benziane Younes</strong></h2>
+              <p class="muted">
+                Frontend developer focused on building accessible, animated and
+                performant user interfaces.
+              </p>
+
+              <div
+                style="
+                  margin-top: 14px;
+                  display: flex;
+                  gap: 12px;
+                  flex-wrap: wrap;
+                "
+              >
+                <div
+                  class="card"
+                  style="display: inline-block; padding: 10px 14px"
+                >
+                  📍 Algeria
+                </div>
+                <div
+                  class="card"
+                  style="display: inline-block; padding: 10px 14px"
+                >
+                  📧
+                  <a
+                    href="mailto:younesbenziane17@gmail.com"
+                    style="color: var(--text); text-decoration: none"
+                    >younesbenziane17@gmail.com</a
+                  >
+                </div>
+                <div
+                  class="card"
+                  style="display: inline-block; padding: 10px 14px"
+                >
+                  Available to work with a team
+                </div>
+              </div>
+
+              <div class="cta">
+                <button
+                  class="btn btn-primary"
+                  onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
+                >
+                  Hire me
+                </button>
+                <button class="btn btn-ghost" onclick="downloadCV()">
+                  Download CV
+                </button>
+              </div>
+
+              <div
+                style="margin-top: 18px; color: var(--muted); font-size: 14px"
+              >
+                <strong>Top skills:</strong>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">Bootstrap</span>
+                <span class="skill">Tailwind CSS</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">TypeScript</span>
+                <span class="skill">React.js</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="photo-wrap reveal" id="photoCard">
+            <div class="photo">
+              <img src="port.jfif" alt="Benziane Younes" />
+              <div class="scene">
+                <div class="cup">
+                  <div class="steam" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="laptop">
+                  <div class="screen"></div>
+                  <div class="keyboard"></div>
+                </div>
+              </div>
+            </div>
+            <div
+              style="
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+              "
+            >
+              <div>
+                <div style="font-weight: 700">Benziane Younes</div>
+                <div class="muted">Frontend Developer</div>
+              </div>
+              <div style="text-align: right; color: var(--muted)">
+                <div>📅 2025</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="reveal">
+          <div class="card">
+            <h3 id="hdd">About me</h3>
+            <p class="muted">
+              Hi! I'm <strong>Benziane</strong>, a frontend developer from
+              Algeria. I build interactive UI with strong attention to
+              animations, performance and responsive design. I love coffee,
+              clean code and pixel-perfect interfaces.
+            </p>
+          </div>
+        </section>
+
+        <section id="skills" class="reveal">
+          <h3 style="margin-top: 18px" id="hdd">Skills</h3>
+          <div class="grid" style="margin-top: 12px">
+            <div class="card">
+              <h3>Frontend</h3>
+              <div class="skills" style="margin-top: 10px">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">Bootstrap</div>
+                <div class="skill">Tailwind CSS</div>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Programming</h3>
+              <div class="skills" style="margin-top: 10px">
+                <div class="skill">JavaScript</div>
+                <div class="skill">TypeScript</div>
+                <div class="skill">React.js</div>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Soft skills</h3>
+              <div class="skills" style="margin-top: 10px">
+                <div class="skill">Team Work</div>
+                <div class="skill">Problem Solving</div>
+                <div class="skill">Communication</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="reveal">
+          <h3 style="margin-top: 18px" id="hdd">Projects</h3>
+          <div class="grid" style="margin-top: 12px">
+            <div class="card">
+              <h3>Animated Portfolio</h3>
+              <p class="muted">
+                A responsive portfolio with CSS animations and dark/light mode —
+                that's this page.
+              </p>
+              <div style="margin-top: 12px">
+                <a
+                  class="muted"
+                  href="#"
+                  onclick="alert('Replace this with your project link')"
+                  >View project →</a
+                >
+              </div>
+            </div>
+            <div class="card">
+              <h3>Todo App</h3>
+              <p class="muted">
+                A modern todo app built with vanilla JS — add, remove, filter,
+                and persist tasks with localStorage.
+              </p>
+              <div style="margin-top: 12px">
+                <a
+                  class="muted"
+                  href="#"
+                  onclick="alert('Replace this with your project link')"
+                  >View project →</a
+                >
+              </div>
+            </div>
+            <div class="card">
+              <h3>Weather UI</h3>
+              <p class="muted">
+                Animated weather interface showcasing API integration and CSS
+                micro-interactions.
+              </p>
+              <div style="margin-top: 12px">
+                <a
+                  class="muted"
+                  href="#"
+                  onclick="alert('Replace this with your project link')"
+                  >View project →</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="reveal">
+          <h3 style="margin-top: 18px" id="hdd">Contact</h3>
+          <div
+            style="display: flex; gap: 18px; flex-wrap: wrap; margin-top: 12px"
+          >
+            <div class="card" style="flex: 1; min-width: 280px">
+              <h4>Get in touch</h4>
+              <p class="muted">
+                Email me at
+                <a href="mailto:younesbenziane17@gmail.com"
+                  >younesbenziane17@gmail.com</a
+                >
+                or send a message below.
+              </p>
+              <form
+                onsubmit="event.preventDefault();contactSubmit();"
+                style="margin-top: 12px"
+              >
+                <input
+                  class="field"
+                  id="name"
+                  placeholder="Your name"
+                  required
+                />
+                <input
+                  class="field"
+                  id="email"
+                  placeholder="Your email"
+                  type="email"
+                  required
+                  style="margin-top: 8px"
+                />
+                <textarea
+                  class="field"
+                  id="message"
+                  placeholder="Message"
+                  rows="4"
+                  style="margin-top: 8px"
+                ></textarea>
+                <div style="margin-top: 8px">
+                  <button class="btn btn-primary" type="submit">
+                    Send message
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <div class="card" style="flex: 1; min-width: 220px">
+              <h4>Details</h4>
+              <p class="muted"><strong>Location:</strong> Algeria</p>
+              <p class="muted">
+                <strong>Email:</strong>
+                <a href="mailto:younesbenziane17@gmail.com"
+                  >younesbenziane17@gmail.com</a
+                >
+              </p>
+              <p class="muted">
+                <strong>Availability:</strong> Available to work with a team
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        © <span id="year"></span> Benziane Younes — Built with Code and a lot of
+        coffe •
+        <span class="muted"></span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
